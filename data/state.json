@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "revision": 49,
+  "revision": 50,
   "capital": 100000,
   "settings": {
     "account": "NRO non-PIS",
@@ -17,7 +17,7 @@
     "frameworkVersion": "v1.0"
   },
   "lastProcessed": null,
-  "status": "No new trades: AI unavailable 2026-09-28: ANTHROPIC_API_KEY missing",
+  "status": "No new trades: Data/universe retrieval failed: 403 Client Error: Forbidden for url: https://niftyindices.com/IndexConstituent/ind_nifty",
   "holidays": [],
   "snapshots": [],
   "trades": [],
@@ -283,6 +283,11 @@
       "date": "2026-09-28",
       "timeIST": "2026-09-29T22:08:19.024581+05:30",
       "message": "AI unavailable 2026-09-28: ANTHROPIC_API_KEY missing"
+    },
+    {
+      "date": "2026-09-28",
+      "timeIST": "2026-12-18T21:59:39.772824+05:30",
+      "message": "Data/universe retrieval failed: 403 Client Error: Forbidden for url: https://niftyindices.com/IndexConstituent/ind_nifty200list.csv"
     }
   ],
   "strategy": {
