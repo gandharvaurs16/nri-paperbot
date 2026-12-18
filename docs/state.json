@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "revision": 50,
+  "revision": 51,
   "capital": 100000,
   "settings": {
     "account": "NRO non-PIS",
@@ -17,7 +17,7 @@
     "frameworkVersion": "v1.0"
   },
   "lastProcessed": null,
-  "status": "No new trades: Data/universe retrieval failed: 403 Client Error: Forbidden for url: https://niftyindices.com/IndexConstituent/ind_nifty",
+  "status": "No new trades: AI unavailable 2026-09-28: ANTHROPIC_API_KEY missing",
   "holidays": [],
   "snapshots": [],
   "trades": [],
